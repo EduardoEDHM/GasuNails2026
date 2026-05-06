@@ -1,0 +1,186 @@
+/* ===========================
+   ESTILOS FOOTER
+   =========================== */
+
+.footer {
+  background: #1c1c1c;
+  color: var(--color-white);
+  padding: 4.5rem 0 0;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Sección de logo/marca */
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.footer-logo i {
+  font-size: 1.4rem;
+  color: var(--color-primary);
+}
+
+.footer-logo h3 {
+  font-family: var(--font-primary);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--color-white);
+  margin: 0;
+}
+
+.footer-tagline {
+  font-family: var(--font-accent);
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.footer-section p {
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+/* Títulos de columnas */
+.footer-section h4 {
+  font-family: var(--font-primary);
+  color: var(--color-white);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+/* Links de navegación */
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.65rem;
+}
+
+.footer-section ul a {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+  font-weight: 400;
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-section ul a:hover {
+  color: var(--color-primary);
+  padding-left: 4px;
+}
+
+/* Social links */
+.social-links {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.social-links a {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.7);
+  overflow: hidden;
+}
+
+.social-links a:hover {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+  transform: translateY(-3px);
+}
+
+.social-links a i {
+  line-height: 1;
+}
+
+/* Contacto — solo enlaces dentro de párrafos para no pisar íconos de .social-links */
+.footer-section p a[href^="tel:"] {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  display: inline;
+  margin-bottom: 0.5rem;
+  transition: var(--transition);
+}
+
+.footer-section p a[href^="tel:"]:hover {
+  color: var(--color-primary);
+}
+
+/* Footer bottom */
+.footer-bottom {
+  padding: 1.5rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-bottom p {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 0.82rem;
+  margin: 0;
+  text-align: center;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .footer {
+    padding: 3rem 0 0;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .footer-section h4 {
+    margin-bottom: 1rem;
+  }
+
+  .social-links {
+    gap: 0.6rem;
+  }
+
+  .social-links a {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+}

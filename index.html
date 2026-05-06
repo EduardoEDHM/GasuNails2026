@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GASU NAILS - Salón de manicura profesional en Azcapotzalco, CDMX. Servicios de uñas de calidad, diseños personalizados y atención experta.">
+  <meta name="keywords" content="uñas, manicura, diseño de uñas, salón de manicura, azcapotzalco, cdmx">
+  <meta name="author" content="GASU NAILS">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="GASU NAILS - Salón de Manicura">
+  <meta property="og:description" content="Uñas Perfectas, Resultados Garantizados. Manicura profesional en CDMX">
+  <meta property="og:type" content="business.business">
+  <meta property="og:url" content="https://gasunails.com">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' fill='%23e75480'>💅</text></svg>">
+
+  <!-- Google Fonts: DM Sans (principal) + Playwrite BR (acento tipográfico) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playwrite+BR:wght@100..400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Lenis smooth scrolling -->
+  <script src="https://cdn.jsdelivr.net/gh/darkroomengineering/lenis@latest/bundled/lenis.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/services.css">
+  <link rel="stylesheet" href="css/gallery.css">
+  <link rel="stylesheet" href="css/testimonials.css">
+  <link rel="stylesheet" href="css/location.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/floating-button.css">
+
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "GASU NAILS",
+    "description": "Salón de manicura profesional en Azcapotzalco, CDMX",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle Renacimiento 368, Local 2",
+      "addressLocality": "San Bartolo Cahualtongo, Azcapotzalco",
+      "postalCode": "02720",
+      "addressCountry": "MX"
+    },
+    "telephone": "+52-56-4009-0366",
+    "url": "https://gasunails.com",
+    "sameAs": ["https://www.instagram.com/gasunails/"]
+  }
+  </script>
+
+  <title>GASU NAILS - Salón de Manicura en CDMX | Uñas Perfectas</title>
+</head>
+<body>
+  <!-- Skip link para accesibilidad de teclado -->
+  <a class="skip-link" href="#hero">Saltar al contenido principal</a>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Menú principal">
+    <div class="navbar-container">
+      <a href="#hero" class="navbar-logo" aria-label="GASU NAILS - Ir al inicio">
+        <img src="assets/logo_blanco.png" alt="GASU NAILS" class="navbar-logo-img" style="width: 40px; height: auto;">
+        <span>GASU NAILS</span>
+      </a>
+
+      <div class="navbar-menu" id="navbar-menu" role="menubar">
+        <a href="#hero" class="navbar-link" role="menuitem">Inicio</a>
+        <a href="#servicios" class="navbar-link" role="menuitem">Servicios</a>
+        <a href="#galeria" class="navbar-link" role="menuitem">Galería</a>
+        <a href="#opiniones" class="navbar-link" role="menuitem">Opiniones</a>
+        <a href="#ubicacion" class="navbar-link" role="menuitem">Ubicación</a>
+      </div>
+
+      <button
+        type="button"
+        class="navbar-toggle"
+        id="navbar-toggle"
+        aria-expanded="false"
+        aria-controls="navbar-menu"
+        aria-label="Abrir menú de navegación"
+      >
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero" aria-label="Bienvenida">
+    <div class="hero-content">
+      <div class="hero-badge" aria-hidden="true">
+        <i class="fas fa-star"></i> Salón Profesional en CDMX
+      </div>
+      <h1 class="hero-title">
+        Uñas Perfectas,<br>Resultados Garantizados
+      </h1>
+      <p class="hero-subtitle">Manicura y diseño profesional con los mejores materiales. Tu belleza, nuestra pasión.</p>
+      <button type="button" class="hero-cta" id="hero-cta" aria-label="Agendar cita ahora">
+        <span>Agendar Ahora</span>
+        <i class="fas fa-calendar-check" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="servicios" class="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow-script">descubre</p>
+        <h2 id="services-title">Nuestros Servicios</h2>
+        <p class="section-subtitle">El arte de embellecer tus manos y pies con cuidado profesional</p>
+      </div>
+
+      <div class="services-grid" id="services-grid" role="list" aria-label="Lista de servicios">
+        <!-- Servicios se cargan desde JavaScript -->
+      </div>
+
+      <div class="services-cta">
+        <button type="button" class="btn-outline-primary" id="download-services" aria-label="Ver catálogo de servicios y precios en PDF">
+          <i class="fas fa-file-pdf" aria-hidden="true"></i>
+          <span>Catálogo de Precios</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section id="galeria" class="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow-script">nuestro</p>
+        <h2 id="gallery-title">Portafolio</h2>
+        <p class="section-subtitle">Cada diseño es una obra de arte hecha a medida para ti</p>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid" role="list" aria-label="Galería de diseños">
+        <!-- Imágenes se cargan desde JavaScript -->
+      </div>
+    </div>
+
+    <!-- Gallery Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+      <div class="lightbox-content">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar imagen">&times;</button>
+        <button type="button" class="lightbox-prev" id="lightbox-prev" aria-label="Imagen anterior">&#10094;</button>
+        <img src="" alt="" class="lightbox-image" id="lightbox-image">
+        <button type="button" class="lightbox-next" id="lightbox-next" aria-label="Siguiente imagen">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section id="opiniones" class="testimonials" aria-labelledby="testimonials-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow-script">opinan de nosotras</p>
+        <h2 id="testimonials-title">Nuestras Clientas</h2>
+        <p class="section-subtitle">Experiencias reales de quienes confían en GASU NAILS</p>
+      </div>
+
+      <div class="testimonials-grid" id="testimonials-grid" role="list" aria-label="Testimonios de clientes">
+        <!-- Testimonios se cargan desde JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION SECTION -->
+  <section id="ubicacion" class="location" aria-labelledby="location-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow-script">visítanos</p>
+        <h2 id="location-title">Encuéntranos</h2>
+      </div>
+
+      <div class="location-content">
+        <div class="location-map">
+          <iframe
+            title="Mapa de ubicación de GASU NAILS"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3760.8371693859497!2d-99.20597352346922!3d19.48328508307893!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d2028f2eab15ad%3A0x64cd7fa54f6833d2!2sCalz.%20Renacimiento%20368%2C%20San%20Bartolo%20Cahualtongo%2C%20Azcapotzalco%2C%2002720%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses!2smx!4v1234567890"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <div class="location-info">
+          <div class="info-item">
+            <div class="info-icon-wrap">
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+            </div>
+            <div class="info-text">
+              <h3>Dirección</h3>
+              <p>Calle Renacimiento 368, Local 2<br>San Bartolo Cahualtongo, Azcapotzalco<br>02720 Ciudad de México, CDMX</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon-wrap">
+              <i class="fas fa-phone" aria-hidden="true"></i>
+            </div>
+            <div class="info-text">
+              <h3>Teléfono</h3>
+              <p><a href="tel:+525640090366">+52 56 4009 0366</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon-wrap">
+              <i class="fas fa-clock" aria-hidden="true"></i>
+            </div>
+            <div class="info-text">
+              <h3>Horarios</h3>
+              <p>Lunes a Viernes: 10:00 AM – 7:00 PM<br>
+              Sábado: 10:00 AM – 6:00 PM<br>
+              Domingo: 11:00 AM – 5:00 PM</p>
+            </div>
+          </div>
+
+          <a
+            href="https://maps.google.com/?q=Calle+Renacimiento+368+Azcapotzalco+CDMX"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary"
+            aria-label="Abrir GASU NAILS en Google Maps (nueva pestaña)"
+          >
+            <i class="fas fa-directions" aria-hidden="true"></i> Ver en Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <i class="fas fa-spa" aria-hidden="true"></i>
+            <h3>GASU NAILS</h3>
+          </div>
+          <span class="footer-tagline">belleza que enamora</span>
+          <p>Salón de manicura profesional con atención de calidad y diseños únicos en Azcapotzalco, CDMX.</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#opiniones">Opiniones</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Síguenos</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/gasunails/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de GASU NAILS">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://wa.me/525640090366" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de GASU NAILS">
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Contacto</h4>
+          <p><strong>Teléfono:</strong> <a href="tel:+525640090366">+52 56 4009 0366</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 GASU NAILS. Todos los derechos reservados. Con sentido y presencia por Viaje Gráfico.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CHAT BUTTON -->
+  <div class="floating-chat" id="floating-chat">
+    <button
+      type="button"
+      class="floating-chat-btn"
+      id="floating-chat-btn"
+      aria-expanded="false"
+      aria-controls="floating-chat-menu"
+      aria-label="Abrir opciones para agendar"
+    >
+      <i class="fas fa-comments" aria-hidden="true"></i>
+    </button>
+
+    <div class="floating-chat-menu" id="floating-chat-menu" role="menu" aria-label="Opciones de contacto">
+      <a
+        href="https://wa.me/525640090366?text=Hola%20GASU%20NAILS,%20me%20gustar%C3%ADa%20agendar%20una%20cita"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="chat-option"
+        role="menuitem"
+        aria-label="Agendar por WhatsApp"
+      >
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        <span>WhatsApp</span>
+      </a>
+      <a
+        href="https://calendar.google.com/calendar/u/0/r"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="chat-option"
+        role="menuitem"
+        aria-label="Agendar en Google Calendar"
+      >
+        <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+        <span>Calendario</span>
+      </a>
+      <a
+        href="https://www.instagram.com/gasunails/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="chat-option"
+        role="menuitem"
+        aria-label="Contactar por Instagram"
+      >
+        <i class="fab fa-instagram" aria-hidden="true"></i>
+        <span>Instagram</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/constants.js"></script>
+  <script src="js/smooth-scroll.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/floating-button.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

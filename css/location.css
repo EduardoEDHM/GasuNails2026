@@ -1,0 +1,148 @@
+/* ===========================
+   ESTILOS LOCATION SECTION
+   =========================== */
+
+.location {
+  background: var(--color-white);
+}
+
+.location-content {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* Mapa */
+.location-map {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-medium);
+  position: sticky;
+  top: 90px;
+}
+
+.location-map iframe {
+  display: block;
+  width: 100%;
+  height: 480px;
+  border: none;
+}
+
+/* Info lateral */
+.location-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.info-item {
+  display: flex;
+  gap: 1rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid rgba(231, 84, 128, 0.1);
+  align-items: flex-start;
+  transition: var(--transition);
+}
+
+.info-item:last-of-type {
+  border-bottom: none;
+}
+
+/* Ícono en pill */
+.info-icon-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--color-pastel-pink), rgba(231, 84, 128, 0.12));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+
+.info-item:hover .info-icon-wrap {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+}
+
+.info-icon-wrap i {
+  font-size: 1rem;
+  color: var(--color-primary);
+  transition: var(--transition);
+}
+
+.info-item:hover .info-icon-wrap i {
+  color: var(--color-white);
+}
+
+.info-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.info-text h3 {
+  font-family: var(--font-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 0.3rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.info-text p {
+  font-family: var(--font-primary);
+  margin: 0;
+  color: var(--color-text-dark);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.info-text a {
+  color: var(--color-text-dark);
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.info-text a:hover {
+  color: var(--color-primary);
+}
+
+.location-info .btn-primary {
+  margin-top: 1.5rem;
+  justify-content: center;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .location-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .location-map {
+    position: static;
+  }
+
+  .location-map iframe {
+    height: 350px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .location-map iframe {
+    height: 280px;
+  }
+
+  .info-item {
+    padding: 1rem 0;
+  }
+
+  .info-icon-wrap {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+  }
+}

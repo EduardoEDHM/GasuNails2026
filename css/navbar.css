@@ -1,0 +1,231 @@
+/* ===========================
+   ESTILOS NAVBAR
+   =========================== */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: background 0.35s ease, backdrop-filter 0.35s ease, box-shadow 0.35s ease;
+  background: transparent;
+}
+
+/* Estado scrolled: fondo blanco glassmorphic */
+.navbar.scrolled {
+  backdrop-filter: blur(14px) saturate(180%);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06), 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* Sobre el hero oscuro: texto blanco */
+.navbar:not(.scrolled) .navbar-logo,
+.navbar:not(.scrolled) .navbar-link {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.navbar:not(.scrolled) .navbar-link:hover {
+  color: #ffffff;
+}
+
+.navbar:not(.scrolled) .navbar-link::after {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.navbar:not(.scrolled) .navbar-toggle span {
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.navbar-logo {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-primary);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.navbar-logo:hover {
+  opacity: 0.85;
+  color: inherit;
+}
+
+.navbar-logo i {
+  font-size: 1.8rem;
+}
+
+/* Menu */
+.navbar-menu {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.navbar-link {
+  color: var(--color-text-dark);
+  font-weight: 500;
+  position: relative;
+  transition: var(--transition);
+}
+
+.navbar-link:hover {
+  color: var(--color-primary);
+}
+
+.navbar-link::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-primary);
+  transition: var(--transition);
+}
+
+.navbar-link:hover::after {
+  width: 100%;
+}
+
+/* Toggle Hamburger */
+.navbar-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+  background: none;
+  border: none;
+  outline: none;
+  padding: 4px;
+  margin: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: none;
+}
+
+.navbar-toggle span {
+  width: 25px;
+  height: 3px;
+  background: var(--color-text-dark);
+  border-radius: 2px;
+  transition: var(--transition);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .navbar-container {
+    padding: 1rem 1.5rem;
+    position: relative;
+    z-index: 1001;
+  }
+
+  .navbar-toggle {
+    display: flex;
+    position: relative;
+    z-index: 1001;
+  }
+
+  /* Navbar bar rosa cuando el menú está abierto */
+  .navbar:has(.navbar-toggle.active) {
+    background: var(--color-primary) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: none !important;
+  }
+
+  .navbar:has(.navbar-toggle.active) .navbar-logo {
+    color: white;
+  }
+
+  /* X spans blancos sobre fondo rosa */
+  .navbar-toggle.active span {
+    background: white !important;
+  }
+
+  /* Menú fullscreen rosa */
+  @keyframes menuFadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+
+  .navbar-menu {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    background: var(--color-primary);
+    z-index: 999;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .navbar-menu.active {
+    display: flex;
+    animation: menuFadeIn 0.28s ease forwards;
+  }
+
+  .navbar-link {
+    padding: 1.25rem 2rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    width: 100%;
+    display: block;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .navbar-link:last-child {
+    border-bottom: none;
+  }
+
+  .navbar-link:hover,
+  .navbar-link:active {
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+  }
+
+  .navbar-link::after {
+    display: none;
+  }
+
+  /* Hamburger animado */
+  .navbar-toggle.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .navbar-toggle.active span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+
+  .navbar-toggle.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  .navbar.scrolled {
+    background: rgba(255, 255, 255, 0.95);
+  }
+}

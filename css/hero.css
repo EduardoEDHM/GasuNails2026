@@ -1,0 +1,226 @@
+/* ===========================
+   ESTILOS HERO SECTION
+   =========================== */
+
+.hero {
+  position: relative;
+  min-height: 100dvh;
+  min-height: 100vh; /* fallback */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--color-white);
+  /* SIN margin-top: navbar es position:fixed y no ocupa espacio en el flow */
+}
+
+/* Gradiente de fondo */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    150deg,
+    #e91e63 0%,
+    #c2185b 35%,
+    #880e4f 65%,
+    #4a0d2e 100%
+  );
+  z-index: 0;
+}
+
+/* Orbs decorativos */
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 15% 40%, rgba(255, 182, 193, 0.22) 0%, transparent 70%),
+    radial-gradient(ellipse 45% 40% at 85% 70%, rgba(255, 105, 180, 0.18) 0%, transparent 70%),
+    radial-gradient(ellipse 30% 30% at 60% 20%, rgba(255, 255, 255, 0.08) 0%, transparent 60%);
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.18);
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 1000px;
+  padding: calc(70px + 3rem) 2rem 3rem; /* padding-top = navbar + breathing room */
+  animation: heroEntrance 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+@keyframes heroEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Badge encima del título */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: rgba(255, 255, 255, 0.95);
+  font-family: var(--font-primary);
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  padding: 7px 20px;
+  border-radius: var(--radius-full);
+  margin-bottom: 1.5rem;
+}
+
+.hero-title {
+  font-family: var(--font-primary);
+  font-size: clamp(2.6rem, 7.5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.05;
+  margin-bottom: 1.25rem;
+  letter-spacing: -1px;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-title-line {
+  display: block;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.hero-subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  margin-bottom: 2.5rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-cta {
+  font-size: 1.05rem;
+  padding: 15px 44px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #2d0b1a;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  animation: heroEntrance 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+
+.hero-cta i {
+  flex-shrink: 0;
+  line-height: 1;
+  font-size: 1.05em;
+}
+
+.hero-cta:hover {
+  background: var(--color-white);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+  color: #1f0814;
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+.hero-cta:focus-visible {
+  outline: 3px solid #2d0b1a;
+  outline-offset: 3px;
+}
+
+/* Scroll indicator */
+.hero-scroll-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  animation: fadeInUp 1s ease 1s both;
+}
+
+.hero-scroll-indicator span {
+  width: 1.5px;
+  height: 40px;
+  background: linear-gradient(to bottom, rgba(255,255,255,0.7), transparent);
+  animation: scrollLine 1.8s ease-in-out infinite;
+}
+
+@keyframes scrollLine {
+  0% { opacity: 1; transform: scaleY(1); transform-origin: top; }
+  100% { opacity: 0; transform: scaleY(0); transform-origin: top; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateX(-50%) translateY(10px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .hero-content,
+  .hero-cta {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  .hero-scroll-indicator {
+    animation: none;
+    opacity: 0.7;
+  }
+  .hero-scroll-indicator span {
+    animation: none;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero-content {
+    padding: calc(70px + 2rem) 1.5rem 2rem;
+  }
+
+  .hero-title {
+    margin-bottom: 0.75rem;
+  }
+
+  .hero-subtitle {
+    margin-bottom: 2rem;
+  }
+
+  .hero-cta {
+    padding: 14px 36px;
+    font-size: 1rem;
+  }
+}
