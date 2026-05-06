@@ -5,6 +5,7 @@
 const navbar = document.getElementById('navbar');
 const navbarToggle = document.getElementById('navbar-toggle');
 const navbarMenu = document.getElementById('navbar-menu');
+const logoImg = document.querySelector('.navbar-logo-img');
 
 // Toggle hamburger menu con aria-expanded
 navbarToggle.addEventListener('click', () => {
@@ -26,8 +27,10 @@ document.querySelectorAll('.navbar-link').forEach(link => {
 window.addEventListener('scroll', () => {
   if (window.scrollY > 50) {
     navbar.classList.add('scrolled');
+    logoImg.src = 'assets/logo_color.png';
   } else {
     navbar.classList.remove('scrolled');
+    logoImg.src = 'assets/logo_blanco.png';
   }
 });
 

@@ -91,7 +91,7 @@ document.getElementById('download-services').addEventListener('click', () => {
   alert('El archivo PDF de servicios y precios estará disponible pronto. Por favor, contacta al salón para más información.');
 });
 
-// Botón agendar en hero → abre el menú flotante
+// Botón agendar en hero → abre el modal de agendamiento
 document.getElementById('hero-cta').addEventListener('click', () => {
-  document.getElementById('floating-chat-btn').click();
+  openBookingModal();
 });

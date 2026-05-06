@@ -96,6 +96,18 @@ const TESTIMONIALS = [
   }
 ];
 
+// Horarios de agendamiento por día (0=Dom, 1=Lun ... 6=Sáb)
+// null = CERRADO | { start, end } en horas 24h (end exclusivo)
+const BOOKING_HOURS = {
+  0: null,                    // Domingo: CERRADO
+  1: { start: 10, end: 19 }, // Lunes: 10am–7pm
+  2: { start: 10, end: 19 }, // Martes: 10am–7pm
+  3: { start: 10, end: 19 }, // Miércoles: 10am–7pm
+  4: { start: 10, end: 19 }, // Jueves: 10am–7pm
+  5: { start: 10, end: 19 }, // Viernes: 10am–7pm
+  6: { start: 10, end: 15 }  // Sábado: 10am–3pm
+};
+
 // Imágenes de ejemplo para la galería (placeholder)
 const GALLERY_IMAGES = [
   {

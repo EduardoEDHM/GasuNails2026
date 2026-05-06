@@ -37,6 +37,7 @@
   <link rel="stylesheet" href="css/location.css">
   <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/floating-button.css">
+  <link rel="stylesheet" href="css/booking.css">
 
   <!-- JSON-LD Schema -->
   <script type="application/ld+json">
@@ -295,6 +296,55 @@
     </div>
   </footer>
 
+  <!-- MODAL DE AGENDAMIENTO -->
+  <div class="booking-modal" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-title" hidden>
+    <div class="booking-overlay" id="booking-overlay"></div>
+    <div class="booking-card">
+      <button type="button" class="booking-close" id="booking-close" aria-label="Cerrar modal">&times;</button>
+
+      <div class="booking-header">
+        <p class="eyebrow-script">agenda tu</p>
+        <h2 id="booking-title">Cita</h2>
+        <p class="booking-subtitle">Selecciona fecha y hora para tu visita</p>
+      </div>
+
+      <div class="booking-fields">
+        <div class="booking-field">
+          <label for="booking-name">Nombre</label>
+          <input type="text" id="booking-name" placeholder="Tu nombre" autocomplete="given-name">
+        </div>
+        <div class="booking-field">
+          <label for="booking-phone">Teléfono</label>
+          <input type="tel" id="booking-phone" placeholder="Tu teléfono" autocomplete="tel">
+        </div>
+      </div>
+
+      <div class="booking-calendar">
+        <div class="cal-nav">
+          <button type="button" class="cal-nav-btn" id="cal-prev" aria-label="Mes anterior">&#10094;</button>
+          <span class="cal-month-label" id="cal-month-label"></span>
+          <button type="button" class="cal-nav-btn" id="cal-next" aria-label="Mes siguiente">&#10095;</button>
+        </div>
+        <div class="cal-grid" id="cal-grid"></div>
+      </div>
+
+      <div class="booking-times" id="booking-times" hidden>
+        <p class="times-label">Horarios disponibles</p>
+        <div class="times-grid" id="times-grid"></div>
+      </div>
+
+      <button type="button" class="booking-confirm-btn" id="booking-confirm-btn" disabled>
+        <i class="fas fa-calendar-check" aria-hidden="true"></i>
+        Confirmar en Google Calendar
+      </button>
+
+      <div class="booking-success" id="booking-success" hidden>
+        <i class="fas fa-check-circle"></i>
+        <p>¡Listo! Se abrió Google Calendar con tu cita pre-llenada. Solo guárdala y recibirás el recordatorio.</p>
+      </div>
+    </div>
+  </div>
+
   <!-- FLOATING CHAT BUTTON -->
   <div class="floating-chat" id="floating-chat">
     <button
@@ -352,6 +402,7 @@
   <script src="js/animations.js"></script>
   <script src="js/gallery.js"></script>
   <script src="js/floating-button.js"></script>
+  <script src="js/booking.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
